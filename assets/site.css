@@ -155,3 +155,6 @@ h2 { font-size: 23px; }
   .row { grid-template-columns: 110px minmax(0, 1fr); gap: 12px; background-image: none; }
   .row-photo img { width: 110px; }
 }
+.sale-announce .sale-contact { font-weight: 700; margin-bottom: 14px; }
+.sale-announce .sale-contact a { color: #f3e3a6; }
+.site-footer a { color: #fff; }
