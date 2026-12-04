@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /owner/
+
+Sitemap: https://rockymountainbaskets.pages.dev/sitemap.xml
