@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /owner/
 
-Sitemap: https://rockymountainbaskets.pages.dev/sitemap.xml
+Sitemap: https://rockymountainbasketsandgifts.com/sitemap.xml
